@@ -1,0 +1,25 @@
+{
+  "no": 1,
+  "code": "#001",
+  "slug": "snuggle",
+  "folder": "001-snuggle",
+  "title": "依偎贴贴",
+  "series": "心动特辑",
+  "quote": "靠在你身边的时候，连风都是暖呼呼的 🌸",
+  "published_date": "2026-12-14",
+  "published_at": "2026-12-14T20:25:25+08:00",
+  "triangles": 58260,
+  "vertices": 29128,
+  "dimensions_mm": [
+    64.0,
+    57.24,
+    6.49
+  ],
+  "stl_bytes": 2913084,
+  "glb_bytes": 1748912,
+  "files": {
+    "stl": "models/001-snuggle/model.stl",
+    "glb": "models/001-snuggle/model.glb",
+    "preview": "models/001-snuggle/preview.png"
+  }
+}

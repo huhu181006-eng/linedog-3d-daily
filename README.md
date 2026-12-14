@@ -7,7 +7,7 @@
 An automated open-source 2D-to-3D pipeline that converts the 90 check-in Linedog 2D illustrations into **watertight 3D-printable relief charms (`.stl`)** and **full-color 3D models (`.glb`)**, publishing one new model every day at **11:00 AM (Asia/Shanghai)**.
 
 > **Live Interactive 3D Gallery:** https://huhu181006-eng.github.io/linedog-3d-daily/  
-> **Progress:** **0 / 90** daily models published
+> **Progress:** **1 / 90** daily models published
 
 ---
 
@@ -27,15 +27,34 @@ An automated open-source 2D-to-3D pipeline that converts the 90 check-in Linedog
 
 ## 🖼️ Published 3D Models Gallery
 
-_No models published yet. The first daily 3D charm will appear on the next scheduled run at 11:00 (Asia/Shanghai)._
+| # | Preview | Model | Mesh | Downloads & 3D View | Date |
+| :---: | :---: | :--- | :--- | :--- | :---: |
+| **#001** | ![snuggle](docs/models/001-snuggle/preview.png) | **依偎贴贴** (`snuggle`) <br> _心动特辑_ | 58,260 tris <br> 64.0 × 57.2 × 6.5 mm | [3D Viewer](https://huhu181006-eng.github.io/linedog-3d-daily/#001-snuggle) · [STL](docs/models/001-snuggle/model.stl) · [GLB](docs/models/001-snuggle/model.glb) | 2026-12-14 |
 
 ---
 
 ## 🚀 Usage
 
+### Prerequisites
+- Python 3.10+ with `Pillow` and `numpy`
+
+### Generate a single 3D model from any 2D image
+
 ```bash
-pip install -r requirements.txt
+python scripts/generate_3d.py --input path/to/dog.gif --out-dir out/my-dog --code "#001" --slug my-dog --title "My Dog"
+```
+
+### Run automated tests
+
+```bash
 python -m unittest discover -s tests -v
+```
+
+### Publish the next daily check-in model
+
+```bash
+python scripts/publish_daily.py
+# Or test locally without pushing/releasing:
 python scripts/publish_daily.py --dry-run
 ```
 
