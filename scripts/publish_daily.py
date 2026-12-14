@@ -13,6 +13,7 @@ import datetime as dt
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -142,7 +143,11 @@ def run_cmd(cmd: list[str], cwd: Path = REPO_ROOT) -> str:
     gh_dir = r"C:\Program Files\GitHub CLI"
     if os.path.isdir(gh_dir) and gh_dir.lower() not in env.get("PATH", "").lower():
         env["PATH"] = f"{env.get('PATH', '')};{gh_dir}"
-    res = subprocess.run(cmd, cwd=str(cwd), env=env, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    resolved_cmd = list(cmd)
+    resolved_exe = shutil.which(resolved_cmd[0], path=env.get("PATH"))
+    if resolved_exe:
+        resolved_cmd[0] = resolved_exe
+    res = subprocess.run(resolved_cmd, cwd=str(cwd), env=env, capture_output=True, text=True, encoding="utf-8", errors="replace")
     if res.returncode != 0:
         raise RuntimeError(f"Command failed ({res.returncode}): {' '.join(cmd)}\nSTDOUT:\n{res.stdout}\nSTDERR:\n{res.stderr}")
     return res.stdout.strip()
