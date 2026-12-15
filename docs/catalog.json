@@ -27,7 +27,32 @@
         "glb": "models/001-snuggle/model.glb",
         "preview": "models/001-snuggle/preview.png"
       }
+    },
+    {
+      "no": 2,
+      "code": "#002",
+      "slug": "nuzzle",
+      "folder": "002-nuzzle",
+      "title": "蹭蹭脸颊",
+      "series": "心动特辑",
+      "quote": "小狗蹭蹭你，把今天的温柔都蹭进你怀里 🐾",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T21:54:40+08:00",
+      "triangles": 57400,
+      "vertices": 28700,
+      "dimensions_mm": [
+        60.47,
+        64.0,
+        6.37
+      ],
+      "stl_bytes": 2870084,
+      "glb_bytes": 1723184,
+      "files": {
+        "stl": "models/002-nuzzle/model.stl",
+        "glb": "models/002-nuzzle/model.glb",
+        "preview": "models/002-nuzzle/preview.png"
+      }
     }
   ],
-  "updatedAt": "2026-12-14T20:25:55+08:00"
+  "updatedAt": "2026-12-15T21:54:40+08:00"
 }

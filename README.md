@@ -7,7 +7,7 @@
 An automated open-source 2D-to-3D pipeline that converts the 90 check-in Linedog 2D illustrations into **watertight 3D-printable relief charms (`.stl`)** and **full-color 3D models (`.glb`)**, publishing one new model every day at **11:00 AM (Asia/Shanghai)**.
 
 > **Live Interactive 3D Gallery:** https://huhu181006-eng.github.io/linedog-3d-daily/  
-> **Progress:** **1 / 90** daily models published
+> **Progress:** **2 / 90** daily models published
 
 ---
 
@@ -29,6 +29,7 @@ An automated open-source 2D-to-3D pipeline that converts the 90 check-in Linedog
 
 | # | Preview | Model | Mesh | Downloads & 3D View | Date |
 | :---: | :---: | :--- | :--- | :--- | :---: |
+| **#002** | ![nuzzle](docs/models/002-nuzzle/preview.png) | **蹭蹭脸颊** (`nuzzle`) <br> _心动特辑_ | 57,400 tris <br> 60.5 × 64.0 × 6.4 mm | [3D Viewer](https://huhu181006-eng.github.io/linedog-3d-daily/#002-nuzzle) · [STL](docs/models/002-nuzzle/model.stl) · [GLB](docs/models/002-nuzzle/model.glb) | 2026-12-15 |
 | **#001** | ![snuggle](docs/models/001-snuggle/preview.png) | **依偎贴贴** (`snuggle`) <br> _心动特辑_ | 58,260 tris <br> 64.0 × 57.2 × 6.5 mm | [3D Viewer](https://huhu181006-eng.github.io/linedog-3d-daily/#001-snuggle) · [STL](docs/models/001-snuggle/model.stl) · [GLB](docs/models/001-snuggle/model.glb) | 2026-12-14 |
 
 ---
