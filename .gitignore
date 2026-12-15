@@ -1,6 +1,7 @@
 __pycache__/
 *.pyc
 .tmp-dry-run/
+_source_couple/
 .venv/
 .DS_Store
 Thumbs.db

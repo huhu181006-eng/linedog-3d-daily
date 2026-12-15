@@ -1,0 +1,85 @@
+name: Daily Publish 3D Linedog
+
+on:
+  schedule:
+    # 03:00 UTC = 11:00 AM Asia/Shanghai (every day)
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Optional dog slug override (leave empty to publish next unpublished check-in dog)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "daily-publish-and-pages"
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    outputs:
+      published: ${{ steps.run_publish.outputs.published }}
+    steps:
+      - name: Checkout linedog-3d-daily
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Checkout source 2D check-in dogs (linedog-couple-box)
+        uses: actions/checkout@v4
+        with:
+          repository: huhu181006-eng/linedog-couple-box
+          path: _source_couple
+          sparse-checkout: |
+            public/dogs-catalog.js
+            public/assets/dogs
+          sparse-checkout-cone-mode: false
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Configure Git author
+        run: |
+          git config user.name "huhu181006-eng"
+          git config user.email "huhu181006@gmail.com"
+
+      - name: Generate and publish next daily 3D Linedog model
+        id: run_publish
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SLUG_INPUT: ${{ inputs.slug }}
+        run: |
+          mv _source_couple "${RUNNER_TEMP}/linedog-couple"
+          if [ -n "$SLUG_INPUT" ]; then
+            python scripts/publish_daily.py --couple-dir "${RUNNER_TEMP}/linedog-couple" --slug "$SLUG_INPUT"
+          else
+            python scripts/publish_daily.py --couple-dir "${RUNNER_TEMP}/linedog-couple"
+          fi
+          echo "published=true" >> "$GITHUB_OUTPUT"
+
+      - name: Upload updated docs/ for GitHub Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy-pages:
+    needs: publish
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy 3D Gallery to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
