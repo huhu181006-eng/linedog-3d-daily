@@ -1,0 +1,25 @@
+{
+  "no": 3,
+  "code": "#003",
+  "slug": "walk-together",
+  "folder": "003-walk-together",
+  "title": "并肩散步",
+  "series": "心动特辑",
+  "quote": "只要和你并肩走着，绕远路也变成了浪漫 🌇",
+  "published_date": "2026-12-16",
+  "published_at": "2026-12-16T21:52:18+08:00",
+  "triangles": 42752,
+  "vertices": 21376,
+  "dimensions_mm": [
+    64.0,
+    47.21,
+    6.33
+  ],
+  "stl_bytes": 2137684,
+  "glb_bytes": 1283756,
+  "files": {
+    "stl": "models/003-walk-together/model.stl",
+    "glb": "models/003-walk-together/model.glb",
+    "preview": "models/003-walk-together/preview.png"
+  }
+}
