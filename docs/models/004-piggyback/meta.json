@@ -1,0 +1,25 @@
+{
+  "no": 4,
+  "code": "#004",
+  "slug": "piggyback",
+  "folder": "004-piggyback",
+  "title": "背你回家",
+  "series": "心动特辑",
+  "quote": "走累了就跳上来，本小狗永远背得动你 🎒",
+  "published_date": "2026-12-17",
+  "published_at": "2026-12-17T17:06:14+08:00",
+  "triangles": 47380,
+  "vertices": 23690,
+  "dimensions_mm": [
+    51.11,
+    64.0,
+    6.24
+  ],
+  "stl_bytes": 2369084,
+  "glb_bytes": 1422588,
+  "files": {
+    "stl": "models/004-piggyback/model.stl",
+    "glb": "models/004-piggyback/model.glb",
+    "preview": "models/004-piggyback/preview.png"
+  }
+}
