@@ -1,0 +1,25 @@
+{
+  "no": 5,
+  "code": "#005",
+  "slug": "best-friend",
+  "folder": "005-best-friend",
+  "title": "天下第一好",
+  "series": "心动特辑",
+  "quote": "盖章认证：我们是全宇宙最合拍的小狗搭子 🏅",
+  "published_date": "2026-12-18",
+  "published_at": "2026-12-18T17:00:46+08:00",
+  "triangles": 28556,
+  "vertices": 14280,
+  "dimensions_mm": [
+    64.0,
+    35.71,
+    6.05
+  ],
+  "stl_bytes": 1427884,
+  "glb_bytes": 857940,
+  "files": {
+    "stl": "models/005-best-friend/model.stl",
+    "glb": "models/005-best-friend/model.glb",
+    "preview": "models/005-best-friend/preview.png"
+  }
+}
