@@ -127,7 +127,32 @@
         "glb": "models/005-best-friend/model.glb",
         "preview": "models/005-best-friend/preview.png"
       }
+    },
+    {
+      "no": 6,
+      "code": "#006",
+      "slug": "high-five",
+      "folder": "006-high-five",
+      "title": "默契击掌",
+      "series": "心动特辑",
+      "quote": "啪！今日份心有灵犀达成 ✨",
+      "published_date": "2026-12-19",
+      "published_at": "2026-12-19T16:49:14+08:00",
+      "triangles": 66036,
+      "vertices": 33020,
+      "dimensions_mm": [
+        64.0,
+        59.56,
+        6.32
+      ],
+      "stl_bytes": 3301884,
+      "glb_bytes": 1982340,
+      "files": {
+        "stl": "models/006-high-five/model.stl",
+        "glb": "models/006-high-five/model.glb",
+        "preview": "models/006-high-five/preview.png"
+      }
     }
   ],
-  "updatedAt": "2026-12-18T17:00:46+08:00"
+  "updatedAt": "2026-12-19T16:49:14+08:00"
 }
