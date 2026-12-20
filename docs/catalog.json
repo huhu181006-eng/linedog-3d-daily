@@ -152,7 +152,32 @@
         "glb": "models/006-high-five/model.glb",
         "preview": "models/006-high-five/preview.png"
       }
+    },
+    {
+      "no": 7,
+      "code": "#007",
+      "slug": "bump-you",
+      "folder": "007-bump-you",
+      "title": "撞进心里",
+      "series": "心动特辑",
+      "quote": "小心！有一只满载爱意的小狗撞进你怀里啦 💥",
+      "published_date": "2026-12-20",
+      "published_at": "2026-12-20T16:55:22+08:00",
+      "triangles": 46572,
+      "vertices": 23284,
+      "dimensions_mm": [
+        64.0,
+        60.34,
+        6.26
+      ],
+      "stl_bytes": 2328684,
+      "glb_bytes": 1398272,
+      "files": {
+        "stl": "models/007-bump-you/model.stl",
+        "glb": "models/007-bump-you/model.glb",
+        "preview": "models/007-bump-you/preview.png"
+      }
     }
   ],
-  "updatedAt": "2026-12-19T16:49:14+08:00"
+  "updatedAt": "2026-12-20T16:55:22+08:00"
 }

@@ -7,7 +7,7 @@
 An automated open-source 2D-to-3D pipeline that converts the 90 check-in Linedog 2D illustrations into **watertight 3D-printable relief charms (`.stl`)** and **full-color 3D models (`.glb`)**, publishing one new model every day at **11:00 AM (Asia/Shanghai)**.
 
 > **Live Interactive 3D Gallery:** https://huhu181006-eng.github.io/linedog-3d-daily/  
-> **Progress:** **6 / 90** daily models published
+> **Progress:** **7 / 90** daily models published
 
 ---
 
@@ -29,6 +29,7 @@ An automated open-source 2D-to-3D pipeline that converts the 90 check-in Linedog
 
 | # | Preview | Model | Mesh | Downloads & 3D View | Date |
 | :---: | :---: | :--- | :--- | :--- | :---: |
+| **#007** | ![bump-you](docs/models/007-bump-you/preview.png) | **撞进心里** (`bump-you`) <br> _心动特辑_ | 46,572 tris <br> 64.0 × 60.3 × 6.3 mm | [3D Viewer](https://huhu181006-eng.github.io/linedog-3d-daily/#007-bump-you) · [STL](docs/models/007-bump-you/model.stl) · [GLB](docs/models/007-bump-you/model.glb) | 2026-12-20 |
 | **#006** | ![high-five](docs/models/006-high-five/preview.png) | **默契击掌** (`high-five`) <br> _心动特辑_ | 66,036 tris <br> 64.0 × 59.6 × 6.3 mm | [3D Viewer](https://huhu181006-eng.github.io/linedog-3d-daily/#006-high-five) · [STL](docs/models/006-high-five/model.stl) · [GLB](docs/models/006-high-five/model.glb) | 2026-12-19 |
 | **#005** | ![best-friend](docs/models/005-best-friend/preview.png) | **天下第一好** (`best-friend`) <br> _心动特辑_ | 28,556 tris <br> 64.0 × 35.7 × 6.0 mm | [3D Viewer](https://huhu181006-eng.github.io/linedog-3d-daily/#005-best-friend) · [STL](docs/models/005-best-friend/model.stl) · [GLB](docs/models/005-best-friend/model.glb) | 2026-12-18 |
 | **#004** | ![piggyback](docs/models/004-piggyback/preview.png) | **背你回家** (`piggyback`) <br> _心动特辑_ | 47,380 tris <br> 51.1 × 64.0 × 6.2 mm | [3D Viewer](https://huhu181006-eng.github.io/linedog-3d-daily/#004-piggyback) · [STL](docs/models/004-piggyback/model.stl) · [GLB](docs/models/004-piggyback/model.glb) | 2026-12-17 |
