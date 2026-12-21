@@ -177,7 +177,32 @@
         "glb": "models/007-bump-you/model.glb",
         "preview": "models/007-bump-you/preview.png"
       }
+    },
+    {
+      "no": 8,
+      "code": "#008",
+      "slug": "blow-heart",
+      "folder": "008-blow-heart",
+      "title": "飞吻吹心",
+      "series": "心动特辑",
+      "quote": "啵～吹出一串粉红爱心飘到你脸上 💋",
+      "published_date": "2026-12-21",
+      "published_at": "2026-12-21T17:57:03+08:00",
+      "triangles": 30528,
+      "vertices": 15264,
+      "dimensions_mm": [
+        64.0,
+        45.97,
+        6.3
+      ],
+      "stl_bytes": 1526484,
+      "glb_bytes": 917024,
+      "files": {
+        "stl": "models/008-blow-heart/model.stl",
+        "glb": "models/008-blow-heart/model.glb",
+        "preview": "models/008-blow-heart/preview.png"
+      }
     }
   ],
-  "updatedAt": "2026-12-20T16:55:22+08:00"
+  "updatedAt": "2026-12-21T17:57:03+08:00"
 }
