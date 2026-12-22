@@ -1,0 +1,25 @@
+{
+  "no": 9,
+  "code": "#009",
+  "slug": "bring-heart",
+  "folder": "009-bring-heart",
+  "title": "捧心献礼",
+  "series": "心动特辑",
+  "quote": "把一颗热乎乎的真心双手奉上 💝",
+  "published_date": "2026-12-22",
+  "published_at": "2026-12-22T17:44:10+08:00",
+  "triangles": 37772,
+  "vertices": 18886,
+  "dimensions_mm": [
+    47.23,
+    64.0,
+    6.12
+  ],
+  "stl_bytes": 1888684,
+  "glb_bytes": 1134352,
+  "files": {
+    "stl": "models/009-bring-heart/model.stl",
+    "glb": "models/009-bring-heart/model.glb",
+    "preview": "models/009-bring-heart/preview.png"
+  }
+}
