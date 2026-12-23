@@ -1,0 +1,25 @@
+{
+  "no": 10,
+  "code": "#010",
+  "slug": "catch-heart",
+  "folder": "010-catch-heart",
+  "title": "接住爱心",
+  "series": "心动特辑",
+  "quote": "稳稳接住你投过来的每一份偏爱 🤲",
+  "published_date": "2026-12-23",
+  "published_at": "2026-12-23T17:25:29+08:00",
+  "triangles": 42876,
+  "vertices": 21438,
+  "dimensions_mm": [
+    63.55,
+    64.0,
+    6.17
+  ],
+  "stl_bytes": 2143884,
+  "glb_bytes": 1287468,
+  "files": {
+    "stl": "models/010-catch-heart/model.stl",
+    "glb": "models/010-catch-heart/model.glb",
+    "preview": "models/010-catch-heart/preview.png"
+  }
+}

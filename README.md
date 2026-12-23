@@ -7,7 +7,7 @@
 An automated open-source 2D-to-3D pipeline that converts the 90 check-in Linedog 2D illustrations into **watertight 3D-printable relief charms (`.stl`)** and **full-color 3D models (`.glb`)**, publishing one new model every day at **11:00 AM (Asia/Shanghai)**.
 
 > **Live Interactive 3D Gallery:** https://huhu181006-eng.github.io/linedog-3d-daily/  
-> **Progress:** **9 / 90** daily models published
+> **Progress:** **10 / 90** daily models published
 
 ---
 
@@ -29,6 +29,7 @@ An automated open-source 2D-to-3D pipeline that converts the 90 check-in Linedog
 
 | # | Preview | Model | Mesh | Downloads & 3D View | Date |
 | :---: | :---: | :--- | :--- | :--- | :---: |
+| **#010** | ![catch-heart](docs/models/010-catch-heart/preview.png) | **接住爱心** (`catch-heart`) <br> _心动特辑_ | 42,876 tris <br> 63.5 × 64.0 × 6.2 mm | [3D Viewer](https://huhu181006-eng.github.io/linedog-3d-daily/#010-catch-heart) · [STL](docs/models/010-catch-heart/model.stl) · [GLB](docs/models/010-catch-heart/model.glb) | 2026-12-23 |
 | **#009** | ![bring-heart](docs/models/009-bring-heart/preview.png) | **捧心献礼** (`bring-heart`) <br> _心动特辑_ | 37,772 tris <br> 47.2 × 64.0 × 6.1 mm | [3D Viewer](https://huhu181006-eng.github.io/linedog-3d-daily/#009-bring-heart) · [STL](docs/models/009-bring-heart/model.stl) · [GLB](docs/models/009-bring-heart/model.glb) | 2026-12-22 |
 | **#008** | ![blow-heart](docs/models/008-blow-heart/preview.png) | **飞吻吹心** (`blow-heart`) <br> _心动特辑_ | 30,528 tris <br> 64.0 × 46.0 × 6.3 mm | [3D Viewer](https://huhu181006-eng.github.io/linedog-3d-daily/#008-blow-heart) · [STL](docs/models/008-blow-heart/model.stl) · [GLB](docs/models/008-blow-heart/model.glb) | 2026-12-21 |
 | **#007** | ![bump-you](docs/models/007-bump-you/preview.png) | **撞进心里** (`bump-you`) <br> _心动特辑_ | 46,572 tris <br> 64.0 × 60.3 × 6.3 mm | [3D Viewer](https://huhu181006-eng.github.io/linedog-3d-daily/#007-bump-you) · [STL](docs/models/007-bump-you/model.stl) · [GLB](docs/models/007-bump-you/model.glb) | 2026-12-20 |
