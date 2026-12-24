@@ -1,0 +1,25 @@
+{
+  "no": 11,
+  "code": "#011",
+  "slug": "heart-coming",
+  "folder": "011-heart-coming",
+  "title": "爱心发射",
+  "series": "心动特辑",
+  "quote": "嘟嘟！满格喜欢正在向你高速派送中 🚀",
+  "published_date": "2026-12-24",
+  "published_at": "2026-12-24T17:41:45+08:00",
+  "triangles": 50596,
+  "vertices": 25298,
+  "dimensions_mm": [
+    54.73,
+    64.0,
+    6.29
+  ],
+  "stl_bytes": 2529884,
+  "glb_bytes": 1519072,
+  "files": {
+    "stl": "models/011-heart-coming/model.stl",
+    "glb": "models/011-heart-coming/model.glb",
+    "preview": "models/011-heart-coming/preview.png"
+  }
+}
