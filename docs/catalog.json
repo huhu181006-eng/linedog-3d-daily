@@ -277,7 +277,32 @@
         "glb": "models/011-heart-coming/model.glb",
         "preview": "models/011-heart-coming/preview.png"
       }
+    },
+    {
+      "no": 12,
+      "code": "#012",
+      "slug": "heart-delivered",
+      "folder": "012-heart-delivered",
+      "title": "心意签收",
+      "series": "心动特辑",
+      "quote": "叮咚，今日份想念已准时送达心口 📦",
+      "published_date": "2026-12-25",
+      "published_at": "2026-12-25T17:43:34+08:00",
+      "triangles": 45988,
+      "vertices": 22990,
+      "dimensions_mm": [
+        64.0,
+        51.29,
+        6.05
+      ],
+      "stl_bytes": 2299484,
+      "glb_bytes": 1380696,
+      "files": {
+        "stl": "models/012-heart-delivered/model.stl",
+        "glb": "models/012-heart-delivered/model.glb",
+        "preview": "models/012-heart-delivered/preview.png"
+      }
     }
   ],
-  "updatedAt": "2026-12-24T17:41:45+08:00"
+  "updatedAt": "2026-12-25T17:43:34+08:00"
 }
