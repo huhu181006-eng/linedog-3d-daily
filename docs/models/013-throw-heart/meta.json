@@ -1,0 +1,25 @@
+{
+  "no": 13,
+  "code": "#013",
+  "slug": "throw-heart",
+  "folder": "013-throw-heart",
+  "title": "抛洒喜欢",
+  "series": "心动特辑",
+  "quote": "把攒了一整天的喜欢统统丢给你 🎯",
+  "published_date": "2026-12-26",
+  "published_at": "2026-12-26T17:17:44+08:00",
+  "triangles": 21528,
+  "vertices": 10762,
+  "dimensions_mm": [
+    64.0,
+    59.18,
+    6.17
+  ],
+  "stl_bytes": 1076484,
+  "glb_bytes": 646956,
+  "files": {
+    "stl": "models/013-throw-heart/model.stl",
+    "glb": "models/013-throw-heart/model.glb",
+    "preview": "models/013-throw-heart/preview.png"
+  }
+}
