@@ -1,0 +1,25 @@
+{
+  "no": 14,
+  "code": "#014",
+  "slug": "toss-heart",
+  "folder": "014-toss-heart",
+  "title": "花式比心",
+  "series": "心动特辑",
+  "quote": "360度无死角向你发射心动信号 💗",
+  "published_date": "2026-12-27",
+  "published_at": "2026-12-27T17:42:09+08:00",
+  "triangles": 27632,
+  "vertices": 13818,
+  "dimensions_mm": [
+    58.3,
+    64.0,
+    6.29
+  ],
+  "stl_bytes": 1381684,
+  "glb_bytes": 830220,
+  "files": {
+    "stl": "models/014-toss-heart/model.stl",
+    "glb": "models/014-toss-heart/model.glb",
+    "preview": "models/014-toss-heart/preview.png"
+  }
+}
