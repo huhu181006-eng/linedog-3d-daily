@@ -352,7 +352,32 @@
         "glb": "models/014-toss-heart/model.glb",
         "preview": "models/014-toss-heart/preview.png"
       }
+    },
+    {
+      "no": 15,
+      "code": "#015",
+      "slug": "receive-heart",
+      "folder": "015-receive-heart",
+      "title": "满怀爱意",
+      "series": "心动特辑",
+      "quote": "被你爱着的小狗，每天都像泡在蜜罐里 🍯",
+      "published_date": "2026-12-28",
+      "published_at": "2026-12-28T18:41:41+08:00",
+      "triangles": 42912,
+      "vertices": 21456,
+      "dimensions_mm": [
+        57.33,
+        64.0,
+        6.34
+      ],
+      "stl_bytes": 2145684,
+      "glb_bytes": 1288556,
+      "files": {
+        "stl": "models/015-receive-heart/model.stl",
+        "glb": "models/015-receive-heart/model.glb",
+        "preview": "models/015-receive-heart/preview.png"
+      }
     }
   ],
-  "updatedAt": "2026-12-27T17:42:09+08:00"
+  "updatedAt": "2026-12-28T18:41:41+08:00"
 }
