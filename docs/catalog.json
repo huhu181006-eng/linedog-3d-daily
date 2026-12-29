@@ -377,7 +377,32 @@
         "glb": "models/015-receive-heart/model.glb",
         "preview": "models/015-receive-heart/preview.png"
       }
+    },
+    {
+      "no": 16,
+      "code": "#016",
+      "slug": "small-heart",
+      "folder": "016-small-heart",
+      "title": "悄悄比心",
+      "series": "心动特辑",
+      "quote": "偷偷比个小心心，今天也比昨天更喜欢你一点 🤏",
+      "published_date": "2026-12-29",
+      "published_at": "2026-12-29T18:18:26+08:00",
+      "triangles": 58088,
+      "vertices": 29044,
+      "dimensions_mm": [
+        56.6,
+        64.0,
+        6.48
+      ],
+      "stl_bytes": 2904484,
+      "glb_bytes": 1743832,
+      "files": {
+        "stl": "models/016-small-heart/model.stl",
+        "glb": "models/016-small-heart/model.glb",
+        "preview": "models/016-small-heart/preview.png"
+      }
     }
   ],
-  "updatedAt": "2026-12-28T18:41:41+08:00"
+  "updatedAt": "2026-12-29T18:18:26+08:00"
 }

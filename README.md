@@ -7,7 +7,7 @@
 An automated open-source 2D-to-3D pipeline that converts the 90 check-in Linedog 2D illustrations into **watertight 3D-printable relief charms (`.stl`)** and **full-color 3D models (`.glb`)**, publishing one new model every day at **11:00 AM (Asia/Shanghai)**.
 
 > **Live Interactive 3D Gallery:** https://huhu181006-eng.github.io/linedog-3d-daily/  
-> **Progress:** **15 / 90** daily models published
+> **Progress:** **16 / 90** daily models published
 
 ---
 
@@ -29,6 +29,7 @@ An automated open-source 2D-to-3D pipeline that converts the 90 check-in Linedog
 
 | # | Preview | Model | Mesh | Downloads & 3D View | Date |
 | :---: | :---: | :--- | :--- | :--- | :---: |
+| **#016** | ![small-heart](docs/models/016-small-heart/preview.png) | **悄悄比心** (`small-heart`) <br> _心动特辑_ | 58,088 tris <br> 56.6 × 64.0 × 6.5 mm | [3D Viewer](https://huhu181006-eng.github.io/linedog-3d-daily/#016-small-heart) · [STL](docs/models/016-small-heart/model.stl) · [GLB](docs/models/016-small-heart/model.glb) | 2026-12-29 |
 | **#015** | ![receive-heart](docs/models/015-receive-heart/preview.png) | **满怀爱意** (`receive-heart`) <br> _心动特辑_ | 42,912 tris <br> 57.3 × 64.0 × 6.3 mm | [3D Viewer](https://huhu181006-eng.github.io/linedog-3d-daily/#015-receive-heart) · [STL](docs/models/015-receive-heart/model.stl) · [GLB](docs/models/015-receive-heart/model.glb) | 2026-12-28 |
 | **#014** | ![toss-heart](docs/models/014-toss-heart/preview.png) | **花式比心** (`toss-heart`) <br> _心动特辑_ | 27,632 tris <br> 58.3 × 64.0 × 6.3 mm | [3D Viewer](https://huhu181006-eng.github.io/linedog-3d-daily/#014-toss-heart) · [STL](docs/models/014-toss-heart/model.stl) · [GLB](docs/models/014-toss-heart/model.glb) | 2026-12-27 |
 | **#013** | ![throw-heart](docs/models/013-throw-heart/preview.png) | **抛洒喜欢** (`throw-heart`) <br> _心动特辑_ | 21,528 tris <br> 64.0 × 59.2 × 6.2 mm | [3D Viewer](https://huhu181006-eng.github.io/linedog-3d-daily/#013-throw-heart) · [STL](docs/models/013-throw-heart/model.stl) · [GLB](docs/models/013-throw-heart/model.glb) | 2026-12-26 |
