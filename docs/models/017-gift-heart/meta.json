@@ -1,0 +1,25 @@
+{
+  "no": 17,
+  "code": "#017",
+  "slug": "gift-heart",
+  "folder": "017-gift-heart",
+  "title": "爱心礼盒",
+  "series": "心动特辑",
+  "quote": "拆开看看，里面装的是岁岁年年的陪伴 🎀",
+  "published_date": "2026-12-30",
+  "published_at": "2026-12-30T18:09:32+08:00",
+  "triangles": 23668,
+  "vertices": 11834,
+  "dimensions_mm": [
+    64.0,
+    60.67,
+    6.04
+  ],
+  "stl_bytes": 1183484,
+  "glb_bytes": 711224,
+  "files": {
+    "stl": "models/017-gift-heart/model.stl",
+    "glb": "models/017-gift-heart/model.glb",
+    "preview": "models/017-gift-heart/preview.png"
+  }
+}
