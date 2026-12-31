@@ -427,7 +427,32 @@
         "glb": "models/017-gift-heart/model.glb",
         "preview": "models/017-gift-heart/preview.png"
       }
+    },
+    {
+      "no": 18,
+      "code": "#018",
+      "slug": "hold-rose",
+      "folder": "018-hold-rose",
+      "title": "叼着玫瑰",
+      "series": "心动特辑",
+      "quote": "浪漫不一定要等节日，今天也想送你一朵花 🌹",
+      "published_date": "2026-12-31",
+      "published_at": "2026-12-31T18:00:21+08:00",
+      "triangles": 38424,
+      "vertices": 19212,
+      "dimensions_mm": [
+        52.41,
+        64.0,
+        6.21
+      ],
+      "stl_bytes": 1921284,
+      "glb_bytes": 1153908,
+      "files": {
+        "stl": "models/018-hold-rose/model.stl",
+        "glb": "models/018-hold-rose/model.glb",
+        "preview": "models/018-hold-rose/preview.png"
+      }
     }
   ],
-  "updatedAt": "2026-12-30T18:09:32+08:00"
+  "updatedAt": "2026-12-31T18:00:21+08:00"
 }
