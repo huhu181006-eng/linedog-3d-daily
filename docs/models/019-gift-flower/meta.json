@@ -1,0 +1,25 @@
+{
+  "no": 19,
+  "code": "#019",
+  "slug": "gift-flower",
+  "folder": "019-gift-flower",
+  "title": "送你小花",
+  "series": "心动特辑",
+  "quote": "路边看到好看的花，第一反应就是想带给你 💐",
+  "published_date": "2027-01-01",
+  "published_at": "2027-01-01T18:31:28+08:00",
+  "triangles": 47456,
+  "vertices": 23728,
+  "dimensions_mm": [
+    49.43,
+    64.0,
+    6.6
+  ],
+  "stl_bytes": 2372884,
+  "glb_bytes": 1424872,
+  "files": {
+    "stl": "models/019-gift-flower/model.stl",
+    "glb": "models/019-gift-flower/model.glb",
+    "preview": "models/019-gift-flower/preview.png"
+  }
+}

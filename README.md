@@ -7,7 +7,7 @@
 An automated open-source 2D-to-3D pipeline that converts the 90 check-in Linedog 2D illustrations into **watertight 3D-printable relief charms (`.stl`)** and **full-color 3D models (`.glb`)**, publishing one new model every day at **11:00 AM (Asia/Shanghai)**.
 
 > **Live Interactive 3D Gallery:** https://huhu181006-eng.github.io/linedog-3d-daily/  
-> **Progress:** **18 / 90** daily models published
+> **Progress:** **19 / 90** daily models published
 
 ---
 
@@ -29,6 +29,7 @@ An automated open-source 2D-to-3D pipeline that converts the 90 check-in Linedog
 
 | # | Preview | Model | Mesh | Downloads & 3D View | Date |
 | :---: | :---: | :--- | :--- | :--- | :---: |
+| **#019** | ![gift-flower](docs/models/019-gift-flower/preview.png) | **送你小花** (`gift-flower`) <br> _心动特辑_ | 47,456 tris <br> 49.4 × 64.0 × 6.6 mm | [3D Viewer](https://huhu181006-eng.github.io/linedog-3d-daily/#019-gift-flower) · [STL](docs/models/019-gift-flower/model.stl) · [GLB](docs/models/019-gift-flower/model.glb) | 2027-01-01 |
 | **#018** | ![hold-rose](docs/models/018-hold-rose/preview.png) | **叼着玫瑰** (`hold-rose`) <br> _心动特辑_ | 38,424 tris <br> 52.4 × 64.0 × 6.2 mm | [3D Viewer](https://huhu181006-eng.github.io/linedog-3d-daily/#018-hold-rose) · [STL](docs/models/018-hold-rose/model.stl) · [GLB](docs/models/018-hold-rose/model.glb) | 2026-12-31 |
 | **#017** | ![gift-heart](docs/models/017-gift-heart/preview.png) | **爱心礼盒** (`gift-heart`) <br> _心动特辑_ | 23,668 tris <br> 64.0 × 60.7 × 6.0 mm | [3D Viewer](https://huhu181006-eng.github.io/linedog-3d-daily/#017-gift-heart) · [STL](docs/models/017-gift-heart/model.stl) · [GLB](docs/models/017-gift-heart/model.glb) | 2026-12-30 |
 | **#016** | ![small-heart](docs/models/016-small-heart/preview.png) | **悄悄比心** (`small-heart`) <br> _心动特辑_ | 58,088 tris <br> 56.6 × 64.0 × 6.5 mm | [3D Viewer](https://huhu181006-eng.github.io/linedog-3d-daily/#016-small-heart) · [STL](docs/models/016-small-heart/model.stl) · [GLB](docs/models/016-small-heart/model.glb) | 2026-12-29 |
