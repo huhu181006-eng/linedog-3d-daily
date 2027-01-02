@@ -477,7 +477,32 @@
         "glb": "models/019-gift-flower/model.glb",
         "preview": "models/019-gift-flower/preview.png"
       }
+    },
+    {
+      "no": 20,
+      "code": "#020",
+      "slug": "small-flower",
+      "folder": "020-small-flower",
+      "title": "头戴小花",
+      "series": "心动特辑",
+      "quote": "打扮得香香软软，准备去见最喜欢的人 🌼",
+      "published_date": "2027-01-02",
+      "published_at": "2027-01-02T17:47:28+08:00",
+      "triangles": 52548,
+      "vertices": 26274,
+      "dimensions_mm": [
+        64.0,
+        56.39,
+        6.25
+      ],
+      "stl_bytes": 2627484,
+      "glb_bytes": 1577632,
+      "files": {
+        "stl": "models/020-small-flower/model.stl",
+        "glb": "models/020-small-flower/model.glb",
+        "preview": "models/020-small-flower/preview.png"
+      }
     }
   ],
-  "updatedAt": "2027-01-01T18:31:28+08:00"
+  "updatedAt": "2027-01-02T17:47:28+08:00"
 }
